@@ -1,26 +1,23 @@
 # California Law Jobs
 
-**255 open roles at 59 employers** · updated December 18, 2026
+**256 open roles at 59 employers** · updated December 18, 2026
 
 Every open legal role in Los Angeles, San Francisco, San Diego, Irvine and the rest of California: associates, paralegals, legal assistants and in-house counsel.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Lewis Brisbois (48), Morgan and Morgan (24), DLA Piper (11), Quintairos Prieto (10), Morrison Foerster (10), Skadden (9), Greenberg Traurig (7), Hogan Lovells (7)
+**Most openings right now:** Lewis Brisbois (48), Morgan and Morgan (24), DLA Piper (11), Quintairos Prieto (10), Morrison Foerster (10), Skadden (9), Perkins Coie (7), Greenberg Traurig (7)
 
 Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/law/california?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs).
 
 | Firm | Role | Location | Experience / class | Posted |
 |---|---|---|---|---|
 | [Intuit](https://www.bellavego.com/firms/intuit?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Assistant General Counsel, Legal Transactions AI Enablement - | Mountain View | 10+ yrs | 2026-12-18 |
-| [Morgan Lewis](https://www.bellavego.com/firms/morgan-lewis?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Legal Administrative Coordinator - Labor & Employment | Orange County | 0-2 yrs | 2026-12-17 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Legal Practice Assistant | Palo Alto | 0-2 yrs | 2026-12-17 |
 | [Brookfield](https://www.bellavego.com/firms/brookfield?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Manager, ABF Fund Finance | Los Angeles | 0-2 yrs | 2026-12-17 |
-| [Capital Group](https://www.bellavego.com/firms/capital-group?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Portfolio Implementation Compliance Analyst | Los Angeles | 0-2 yrs | 2026-12-17 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Litigation Project Assistant | Los Angeles | 3+ yrs | 2026-12-17 |
-| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Associate Attorney | Concord | 2+ yrs | 2026-12-17 |
-| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Associate Attorney | Concord | 2+ yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Associate Attorney | Los Angeles | 2+ yrs | 2026-12-17 |
+| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Associate Attorney | Concord | 2+ yrs | 2026-12-17 |
+| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Associate Attorney | Concord | 2+ yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Associate Attorney | Irvine | 2+ yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Attorney | Glendale | 0-2 yrs | 2026-12-17 |
 | [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Discovery Attorney | Los Angeles | 0-2 yrs | 2026-12-17 |
@@ -31,13 +28,16 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Intuit](https://www.bellavego.com/firms/intuit?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Principal Compliance Manager - Fintech/Money Transmission - | Mountain View | 8+ yrs | 2026-12-17 |
 | [Intuit](https://www.bellavego.com/firms/intuit?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Senior Assistant General Counsel - Privacy, Data Innovation & Protection - | Mountain View | 5+ yrs | 2026-12-17 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Legal Administrative Assistant - Disputes | Los Angeles +more | 2+ yrs | 2026-12-17 |
-| Sixth Street | US Deal Counsel (SF) | San Francisco | 6+ yrs | 2026-12-16 |
+| [Morgan Lewis](https://www.bellavego.com/firms/morgan-lewis?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Legal Administrative Coordinator - Labor & Employment | Orange County | 0-2 yrs | 2026-12-16 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Legal Practice Assistant | Palo Alto | 5+ yrs | 2026-12-16 |
+| [Gunderson Dettmer](https://www.bellavego.com/firms/gunderson-dettmer?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Legal Administrative Assistant | San Francisco | 0-2 yrs | 2026-12-16 |
+| [Capital Group](https://www.bellavego.com/firms/capital-group?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Portfolio Implementation Compliance Analyst | Los Angeles | 0-2 yrs | 2026-12-16 |
 | [Mercer Advisors](https://www.bellavego.com/firms/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Senior Estate Planning Attorney (San Diego, Orange County, or Bay Area) | Newport Beach +more | 3+ yrs | 2026-12-16 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Employment Law Attorney | Irvine +more | 0-2 yrs | 2026-12-16 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Business Immigration Attorney (Senior Associate) | Santa Clara | 3+ yrs | 2026-12-16 |
 | Disability Rights California | Staff Attorney / Clients' Rights Advocate 1 or 2 | Berkeley | 0-2 yrs | 2026-12-16 |
 | [Intuit](https://www.bellavego.com/firms/intuit?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Summer 2027: Technical Compliance Manager Intern - | San Diego | 2027 Summer Intern | 2026-12-16 |
-| [Gunderson Dettmer](https://www.bellavego.com/firms/gunderson-dettmer?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Legal Administrative Assistant | San Francisco | 0-2 yrs | 2026-12-16 |
+| Sixth Street | US Deal Counsel (SF) | San Francisco | 6+ yrs | 2026-12-16 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Conflicts Attorney | Walnut Creek | 3+ yrs | 2026-12-16 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Conflicts Attorney | San Francisco | 3+ yrs | 2026-12-16 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Conflicts Attorney | Costa Mesa | 3+ yrs | 2026-12-16 |
@@ -51,12 +51,12 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Personal Injury Pre Suit Attorney | Los Angeles | 2+ yrs | 2026-12-15 |
 | [Troutman Pepper](https://www.bellavego.com/firms/troutman-pepper?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Healthcare Litigation Associate - Los Angeles | Los Angeles | 3+ yrs | 2026-12-15 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Consumer Product Defense Litigation Associate (Junior to Mid-Level) - Sacramento | Sacramento | 2+ yrs | 2026-12-15 |
+| [Sedgwick](https://www.bellavego.com/firms/sedgwick?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | General Counsel Outside Litigation / Public Entity Pooling / Northern California | Sacramento | 0-2 yrs | 2026-12-14 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Legal Executive Assistant - Litigation | Los Angeles | 0-2 yrs | 2026-12-14 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Legal Executive Assistant - Disputes | San Francisco | 0-2 yrs | 2026-12-14 |
 | Disability Rights California | Staff Attorney/Clients’ Right Advocate 1 or 2 | Los Angeles | 0-2 yrs | 2026-12-14 |
 | [Intuit](https://www.bellavego.com/firms/intuit?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Litigation Paralegal - | Mountain View | 5+ yrs | 2026-12-14 |
 | [Hogan Lovells](https://www.bellavego.com/firms/hogan-lovells?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Disputes, Commercial Litigation Associate, Mid-Level | Los Angeles | 4+ yrs | 2026-12-14 |
-| [Sedgwick](https://www.bellavego.com/firms/sedgwick?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | General Counsel Outside Litigation / Public Entity Pooling / Northern California | Sacramento | 0-2 yrs | 2026-12-14 |
 | [Hogan Lovells](https://www.bellavego.com/firms/hogan-lovells?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | IP & Technology Transactions Associate, Mid-Senior Level | San Francisco | 5+ yrs | 2026-12-14 |
 | [Hogan Lovells](https://www.bellavego.com/firms/hogan-lovells?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | IP, Technology Patent Counseling and Prosecution, Associate, Mid-Senior Level | San Francisco +more | 3+ yrs | 2026-12-14 |
 | [Hogan Lovells](https://www.bellavego.com/firms/hogan-lovells?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Patent Litigation Associate, Mid-Senior Level | San Francisco +more | 3+ yrs | 2026-12-14 |
@@ -68,14 +68,12 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Immigration Consultant (Experienced) | Santa Clara | 0-2 yrs | 2026-12-12 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Senior Immigration Consultant | Santa Clara | 3+ yrs | 2026-12-12 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Sr. Paralegal - Corporate | San Francisco +more | 5+ yrs | 2026-12-12 |
-| [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Commercial Litigation Attorneys | Los Angeles | 7+ yrs | 2026-12-11 |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Vice President, Senior Commercial Counsel | Los Angeles | 5+ yrs | 2026-12-11 |
-| [Davis Polk](https://www.bellavego.com/firms/davis-polk?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Conflicts Analyst | Northern California | 0-2 yrs | 2026-12-10 |
+| [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Commercial Litigation Attorneys | Los Angeles | 7+ yrs | 2026-12-11 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Transactional Tax Associate (LA) | Los Angeles | 2+ yrs | 2026-12-10 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | M&A Associate (San Francisco or Palo Alto) | San Francisco | 2+ yrs | 2026-12-10 |
-| [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Senior Capital Markets Associate (San Diego) | San Diego | 3+ yrs | 2026-12-10 |
+| [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Senior Capital Markets Associate (San Diego) | San Diego | 5+ yrs | 2026-12-10 |
 | [DLA Piper](https://www.bellavego.com/firms/dla-piper?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Corporate M&A Associate (San Diego) | San Diego | 2+ yrs | 2026-12-10 |
-| [Goodwin](https://www.bellavego.com/firms/goodwin?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | IP/Patent Administrator | San Diego | 0-2 yrs | 2026-12-10 |
 | [Relativity](https://www.bellavego.com/firms/relativity?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Technical Specialist, Sr CNC Programmer | Long Beach | 5+ yrs | 2026-12-10 |
 | [Gibson Dunn](https://www.bellavego.com/firms/gibson-dunn?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Litigation Docket Clerk | Los Angeles +more | 3+ yrs | 2026-12-10 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Personal Injury Case Manager | Los Angeles | 2+ yrs | 2026-12-10 |
@@ -88,13 +86,14 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Nationwide](https://www.bellavego.com/firms/nationwide?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Sr. Director, State Legislative and Regulatory Affairs - CA | California - Sacramento | 10+ yrs | 2026-12-10 |
 | [Nationwide](https://www.bellavego.com/firms/nationwide?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Sr. Trial Attorney - In-House | California - Glendale +more | 8+ yrs | 2026-12-10 |
 | [Nationwide](https://www.bellavego.com/firms/nationwide?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Sr. Trial Attorney | California - Los Angeles | 8+ yrs | 2026-12-10 |
-| [Goodwin](https://www.bellavego.com/firms/goodwin?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Foreign Filing Paralegal | San Diego | 0-2 yrs | 2026-12-09 |
+| [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Assistant Paralegal | San Diego | 0-2 yrs | 2026-12-09 |
+| [Davis Polk](https://www.bellavego.com/firms/davis-polk?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Conflicts Analyst | Northern California | 0-2 yrs | 2026-12-09 |
+| [Goodwin](https://www.bellavego.com/firms/goodwin?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | IP/Patent Administrator | San Diego | 0-2 yrs | 2026-12-09 |
 | [Mercer Advisors](https://www.bellavego.com/firms/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Estate Planning Partner, UHNW (Orange County) | Newport Beach | 15+ yrs | 2026-12-09 |
 | [Mercer Advisors](https://www.bellavego.com/firms/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Estate Planning Partner, UHNW (San Francisco) | San Francisco | 15+ yrs | 2026-12-09 |
 | [Mercer Advisors](https://www.bellavego.com/firms/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Managing Partner, Estate Planning - UHNW (Orange County) | Newport Beach | 20+ yrs | 2026-12-09 |
 | [Mercer Advisors](https://www.bellavego.com/firms/mercer-advisors?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Managing Partner, Estate Planning - UHNW (San Francisco) | San Francisco | 20+ yrs | 2026-12-09 |
 | [Major Lindsey and Africa](https://www.bellavego.com/firms/major-lindsey-and-africa?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Interim Banking Fraud and Claims Counsel - REMOTE | Los Angeles | 5+ yrs | 2026-12-09 |
-| [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Assistant Paralegal | San Diego | 0-2 yrs | 2026-12-09 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Toxic Tort Litigation Attorneys | San Francisco | 0-2 yrs | 2026-12-09 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Toxic Tort Litigation Attorneys | San Diego | 7+ yrs | 2026-12-09 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Toxic Tort Litigation Attorneys | Los Angeles | 7+ yrs | 2026-12-09 |
@@ -137,13 +136,14 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Insurance Coverage/Bad Faith Litigation Attorneys | San Francisco | 0-2 yrs | 2026-12-09 |
 | [Lewis Brisbois](https://www.bellavego.com/firms/lewis-brisbois?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Insurance Coverage/Bad Faith Litigation Attorneys | Costa Mesa | 0-2 yrs | 2026-12-09 |
 | [Capital Group](https://www.bellavego.com/firms/capital-group?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Counsel | Los Angeles +more | 0-2 yrs | 2026-12-09 |
+| [Troutman Pepper](https://www.bellavego.com/firms/troutman-pepper?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Legal Administrative Assistant | San Diego | 2+ yrs | 2026-12-08 |
+| [Goodwin](https://www.bellavego.com/firms/goodwin?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Foreign Filing Paralegal | San Diego | 0-2 yrs | 2026-12-08 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Medical Malpractice Litigation Associate Attorney | Irvine | 1+ yr | 2026-12-08 |
 | [Akerman](https://www.bellavego.com/firms/akerman?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | IP Docketing Specialist | Los Angeles | 0-2 yrs | 2026-12-08 |
 | [Akerman](https://www.bellavego.com/firms/akerman?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Docketing Specialist (Litigation) - Remote Option Available | Los Angeles | 0-2 yrs | 2026-12-08 |
 | [Akerman](https://www.bellavego.com/firms/akerman?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | IP Docketing Supervisor | Los Angeles | 0-2 yrs | 2026-12-08 |
 | [Sheppard Mullin](https://www.bellavego.com/firms/sheppard-mullin?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Litigation Paralegal (Los Angeles) | Los Angeles | 8+ yrs | 2026-12-08 |
 | [Clark Hill](https://www.bellavego.com/firms/clark-hill?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Labor & Employment Associate - California | Los Angeles +more | 1+ yr | 2026-12-08 |
-| [Troutman Pepper](https://www.bellavego.com/firms/troutman-pepper?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Legal Administrative Assistant | San Diego | 0-2 yrs | 2026-12-08 |
 | [Nelson Mullins](https://www.bellavego.com/firms/nelson-mullins?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Litigation Administrative Assistant | San Diego | 4+ yrs | 2026-12-08 |
 | [Abbott](https://www.bellavego.com/firms/abbott?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Regulatory Affairs Operations Specialist - Vascular (on-site) | United States - California - Temecula +m | 2+ yrs | 2026-12-08 |
 | [Sheppard Mullin](https://www.bellavego.com/firms/sheppard-mullin?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Conflicts Analyst (Multiple Offices) | Los Angeles | 2+ yrs | 2026-12-07 |
@@ -158,6 +158,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | Harvey AI | Compliance Analyst | San Francisco | 3+ yrs | 2026-12-03 |
 | [Berry Appleman and Leiden](https://www.bellavego.com/firms/berry-appleman-and-leiden?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Business Immigration Attorney (Associate) | Santa Clara | 2+ yrs | 2026-12-03 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | 2028 Summer Associate - 2L (class of 2029) - SF | San Francisco | 2L | 2026-12-03 |
+| [Morgan Lewis](https://www.bellavego.com/firms/morgan-lewis?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | IP Practice Group Support Assistant | San Francisco | 0-2 yrs | 2026-12-02 |
 | BXP | Associate Counsel | San Francisco | 2+ yrs | 2026-12-02 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Personal Injury Litigation Attorney | Los Angeles | 5+ yrs | 2026-12-02 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Debt Finance Associate | Los Angeles | 3+ yrs | 2026-12-02 |
@@ -168,7 +169,6 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Nixon Peabody](https://www.bellavego.com/firms/nixon-peabody?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Healthcare Counsel | Los Angeles | 8+ yrs | 2026-12-02 |
 | [Nixon Peabody](https://www.bellavego.com/firms/nixon-peabody?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Healthcare Senior Associate | Los Angeles | 6+ yrs | 2026-12-02 |
 | [Dechert](https://www.bellavego.com/firms/dechert?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Mergers & Acquisitions Associate | San Francisco | 4+ yrs | 2026-12-02 |
-| [Morgan Lewis](https://www.bellavego.com/firms/morgan-lewis?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | IP Practice Group Support Assistant | San Francisco | 0-2 yrs | 2026-12-02 |
 | [Abbott](https://www.bellavego.com/firms/abbott?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Regulatory Affairs Manager - Vascular (on-site) | United States - California - Santa Clara | 3+ yrs | 2026-12-02 |
 | [White and Case](https://www.bellavego.com/firms/white-and-case?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Associate - Technology Litigation | Los Angeles +more | 3+ yrs | 2026-12-02 |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | 2L Summer Associate | San Diego | 2L | 2026-12-01 |
@@ -178,6 +178,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Visa](https://www.bellavego.com/firms/visa?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Associate Counsel, Privacy & AI | US - Foster City | 2+ yrs | 2026-12-01 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | 2028 Summer Associate - 2L (class of 2029) - Los Angeles | Los Angeles | 2L | 2026-12-01 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | 2028 Summer Associate - 2L (class of 2029) - San Diego | San Diego | 2L | 2026-12-01 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Emerging Companies & Venture Capital Associate Attorney - Midlevel to Senior | Los Angeles +more | 5+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Case Manager | Irvine | 2+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Employment Law Litigation Paralegal | Irvine | 2+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | General Liability Associate Attorney | Los Angeles | 1+ yr | 2026-11-25 |
@@ -187,16 +188,16 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Medical Malpractice Attorney | Los Angeles | 5+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Operations Paralegal | Irvine +more | 0-2 yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Personal Injury Pre Suit Attorney | Irvine | 2+ yrs | 2026-11-25 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Pre-Suit Attorney - Employment Law Group | Los Angeles | 0-2 yrs | 2026-11-25 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Pre-Suit Attorney - Employment Law Group | Los Angeles | 0-2 yrs | 2026-11-25 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Pre-Suit Attorney - Employment Law Group | Los Angeles | 0-2 yrs | 2026-11-25 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Pre-Suit Attorney - Employment Law Group | Los Angeles | 0-2 yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Pre-Suit Attorney - Employment Law Group | Irvine +more | 0-2 yrs | 2026-11-25 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Pre-Suit Attorney - Employment Law Group | Los Angeles | 0-2 yrs | 2026-11-25 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Pre-Suit Attorney - Employment Law Group | Los Angeles | 0-2 yrs | 2026-11-25 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Pre-Suit Attorney - Employment Law Group | Los Angeles | 0-2 yrs | 2026-11-25 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Pre-Suit Attorney - Employment Law Group | Los Angeles | 0-2 yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Presuit Secretary | Irvine | 0-2 yrs | 2026-11-25 |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Trial Attorney | Los Angeles | 5+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Trial Attorney | Sacramento | 5+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Trial Attorney | Sacramento | 5+ yrs | 2026-11-25 |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Trial Attorney | Irvine | 3+ yrs | 2026-11-25 |
+| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Trial Attorney | Los Angeles | 5+ yrs | 2026-11-25 |
 | [Paul Weiss](https://www.bellavego.com/firms/paul-weiss/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Silicon Valley - 2028 2L Summer Associate Application | Silicon Valley | 2L | 2026-11-25 |
 | [Alston and Bird](https://www.bellavego.com/firms/alston-and-bird?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Paralegal - Commercial Real Estate | Los Angeles | 0-2 yrs | 2026-11-25 |
 | Winston and Strawn | Los Angeles - Practice Operations Manager - Litigation | Los Angeles | 5+ yrs | 2026-11-24 |
@@ -206,8 +207,8 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Nelson Mullins](https://www.bellavego.com/firms/nelson-mullins?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Litigation Administrative Assistant | Los Angeles | 4+ yrs | 2026-11-24 |
 | [Nelson Mullins](https://www.bellavego.com/firms/nelson-mullins?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Litigation Docketing Specialist | Los Angeles | 2+ yrs | 2026-11-24 |
 | [Abbott](https://www.bellavego.com/firms/abbott?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Senior Regulatory Affairs Specialist - Lingo (on-site) | United States - California - Alameda | 2+ yrs | 2026-11-24 |
-| [Gibson Dunn](https://www.bellavego.com/firms/gibson-dunn?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Senior Litigation Paralegal | Palo Alto +more | 8+ yrs | 2026-11-23 |
 | [Gibson Dunn](https://www.bellavego.com/firms/gibson-dunn?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Senior Litigation Paralegal | Los Angeles | 8+ yrs | 2026-11-23 |
+| [Gibson Dunn](https://www.bellavego.com/firms/gibson-dunn?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Senior Litigation Paralegal | Palo Alto +more | 8+ yrs | 2026-11-23 |
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Landlord-Tenant Litigation Attorneys | Irvine | 3+ yrs | 2026-11-23 |
 | [Bowman and Brooke](https://www.bellavego.com/firms/bowman-and-brooke?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Associate Litigation Attorney | Torrance | 2+ yrs | 2026-11-20 |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | Litigation Legal Support Specialist | San Diego | 0-2 yrs | 2026-11-20 |
@@ -223,7 +224,7 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | 2027 1L Summer Associate (Dual Summer) - Palo Alto | Palo Alto | 1L | 2026-11-18 |
 | [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/1l-summer?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | 2027 1L Summer Associate (Dual Summer) - Los Angeles | Los Angeles | 1L | 2026-11-18 |
 | [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | 2028 2L Summer Associate - Los Angeles | Los Angeles | 2L | 2026-11-18 |
-| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | 2027 2L Summer Associate - Los Angeles | Los Angeles | 2L | 2026-11-17 |
+| [Perkins Coie](https://www.bellavego.com/firms/perkins-coie/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | 2027 2L Summer Associate - Los Angeles | Los Angeles | 2L | 2026-11-18 |
 | [Alston and Bird](https://www.bellavego.com/firms/alston-and-bird/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | 2027 (2L) Summer Associate - Los Angeles | Los Angeles | 2L | 2026-11-13 |
 | [Katten](https://www.bellavego.com/firms/katten/1l-summer?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | 2027 1L/2028 2L Summer Associate (Los Angeles-Century City) | Los Angeles | 1L | 2026-11-09 |
 | [Haynes Boone](https://www.bellavego.com/firms/haynes-boone?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) | 2026 Orange County IP Litigation Associate | Orange County | 2026 FT Grad | 2026-11-09 |
