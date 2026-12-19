@@ -16,7 +16,7 @@ Quick answers with live counts: [who is hiring in finance and law right now](htt
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | Assistant General Counsel, Legal Transactions AI Enablement - | Mountain View | 10+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
+| *Members only* | Assistant General Counsel, Legal Transactions AI Enablement | Mountain View | 10+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | Litigation Project Assistant | Los Angeles | 3+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | Associate Attorney | Los Angeles | 2+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | Associate Attorney | Concord | 2+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
@@ -28,8 +28,8 @@ Quick answers with live counts: [who is hiring in finance and law right now](htt
 | *Members only* | Litigation Attorney | Irvine | 0-2 yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | Product Liability Attorney | Los Angeles | 0-2 yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | Worker's Compensation Attorney | Glendale | 0-2 yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
-| *Members only* | Principal Compliance Manager - Fintech/Money Transmission - | Mountain View | 8+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
-| *Members only* | Senior Assistant General Counsel - Privacy, Data Innovation & Protection - | Mountain View | 5+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
+| *Members only* | Principal Compliance Manager - Fintech/Money Transmission | Mountain View | 8+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
+| *Members only* | Senior Assistant General Counsel - Privacy, Data Innovation & Protection | Mountain View | 5+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | Manager, ABF Fund Finance | Los Angeles | 0-2 yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | Legal Administrative Assistant - Disputes | Los Angeles +more | 2+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | Legal Administrative Coordinator - Labor & Employment | Orange County | 0-2 yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
@@ -39,7 +39,7 @@ Quick answers with live counts: [who is hiring in finance and law right now](htt
 | *Members only* | Business Immigration Attorney (Senior Associate) | Santa Clara | 3+ yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | Staff Attorney / Clients' Rights Advocate 1 or 2 | Berkeley | 0-2 yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | Labor and Employment Paralegal | San Francisco | 8+ yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
-| *Members only* | Summer 2027: Technical Compliance Manager Intern - | San Diego | 2027 Summer Intern | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
+| *Members only* | Summer 2027: Technical Compliance Manager Intern | San Diego | 2027 Summer Intern | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | Legal Administrative Assistant | San Francisco | 0-2 yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | Portfolio Implementation Compliance Analyst | Los Angeles | 0-2 yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
 | *Members only* | US Deal Counsel (SF) | San Francisco | 6+ yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs) |
