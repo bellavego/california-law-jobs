@@ -2,30 +2,48 @@
 
 Legal roles in Los Angeles, San Francisco, San Diego, Irvine and the rest of California: associates, paralegals, legal assistants and in-house counsel.
 
-**How to open a role**
+**576 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/law/california?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-search).
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 20 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-trial), card needed, then $17 a month.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (20)](#new-in-the-last-3-days-20)
 
-**703 open postings from 153 employers on our board** (596 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law/california?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.search)
+**Closing in the next 7 days (4 jobs)**
+
+- **Dec 31** · [Summer 2027 Law School Internship](https://www.bellavego.com/jobs/san-francisco-public-defender-summer-2027-law-school-internship-4d71bdb?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · San Francisco Public Defender · San Francisco, CA
+- **Jan 1** · [Legal Practice Assistant](https://www.bellavego.com/jobs/perkins-coie-legal-practice-assistant-db4754d?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · Perkins Coie · Palo Alto, CA
+- **Jan 4** · [Senior Paralegal](https://www.bellavego.com/jobs/boeing-senior-paralegal-87903a1?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · Boeing · Seal Beach, CA +2
+- **Jan 4** · [1L LCLD Scholar (Summer 2027)](https://www.bellavego.com/jobs/hanson-bridgett-1l-lcld-scholar-summer-2027-49aa8e3?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · Hanson Bridgett · San Francisco, CA
+- [More closing dates](#more-closing-dates)
+
+**Newest free jobs**
+
+- [2027 Summer Law Clerk, Correctional Law Section](https://www.bellavego.com/jobs/california-attorney-general-2027-summer-law-clerk-correctional-law-section-7fc5e62?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · California Attorney General · San Francisco, CA · posted Dec 26
+- [Summer 2027 Criminal Division Legal Intern](https://www.bellavego.com/jobs/san-diego-city-attorney-summer-2027-criminal-division-legal-intern-1c01095?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · San Diego City Attorney · San Diego, CA · posted Dec 26
+- [Summer 2027 Legal Internship](https://www.bellavego.com/jobs/san-diego-county-public-defender-summer-2027-legal-internship-d17a8a5?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · San Diego County Public Defender · San Diego, CA · posted Dec 26
+- [Appeals Unit Law Clerk](https://www.bellavego.com/jobs/federal-public-defender-central-district-appeals-unit-law-clerk-621d1c6?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · Federal Public Defender, Central District of California · Los Angeles, CA · posted Dec 25
+- [Legal Executive Assistant - Disputes](https://www.bellavego.com/jobs/dla-piper-legal-executive-assistant-disputes-5ce9a39?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · DLA Piper · Los Angeles, CA · posted Dec 25
+
+**Members can open 20 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/california?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-20). 7-day trial, card needed, then $17 a month.
+
+**Closest lists:** [Los Angeles Law Jobs](https://github.com/bellavego/los-angeles-law-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
+
+**703 open postings from 153 employers on our board** (596 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Fragomen (30), DLA Piper (29), Allen Matkins (21), Lewis Brisbois (18), Morgan and Morgan (18), Tyson and Mendes (18). 461 postings state pay and 33 state a closing date.
 
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (20)](#new-in-the-last-3-days-20)
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/california-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
 
-## Closing soonest
+## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Dec 31 | San Francisco Public Defender | [Summer 2027 Law School Internship](https://www.bellavego.com/jobs/san-francisco-public-defender-summer-2027-law-school-internship-4d71bdb?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing) |
-| Jan 1 | Perkins Coie | [Legal Practice Assistant](https://www.bellavego.com/jobs/perkins-coie-legal-practice-assistant-db4754d?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing) |
-| Jan 4 | Boeing | [Senior Paralegal](https://www.bellavego.com/jobs/boeing-senior-paralegal-87903a1?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing) |
-| Jan 4 | Hanson Bridgett | [1L LCLD Scholar (Summer 2027)](https://www.bellavego.com/jobs/hanson-bridgett-1l-lcld-scholar-summer-2027-49aa8e3?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing) |
 | Jan 7 | Salesforce | [Senior Corporate Counsel](https://www.bellavego.com/jobs/salesforce-senior-corporate-counsel-b5b6bda?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing) |
 | Jan 8 | Thomson Reuters | [Sales Executive, CoCounsel Legal](https://www.bellavego.com/jobs/thomson-reuters-sales-executive-cocounsel-legal-db25b56?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing) |
 | Jan 18 | San Diego County District Attorney | [2027 1L Legal Scholar Program](https://www.bellavego.com/jobs/san-diego-county-district-attorney-2027-1l-legal-scholar-program-4d958de?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing) |
 | Jan 19 | San Diego County Public Defender | [Summer 2027 Legal Internship](https://www.bellavego.com/jobs/san-diego-county-public-defender-summer-2027-legal-internship-d17a8a5?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing) |
+| Jan 31 | Federal Public Defender, Central District of California | [Appeals Unit Law Clerk](https://www.bellavego.com/jobs/federal-public-defender-central-district-appeals-unit-law-clerk-621d1c6?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing) |
+| Jan 31 | O'Melveny and Myers | [2028 2L Summer Associate - Los Angeles](https://www.bellavego.com/jobs/o-melveny-and-myers-2028-2l-summer-associate-los-angeles-ee27e23?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing)<br>[2028 2L Summer Associate - Newport Beach](https://www.bellavego.com/jobs/o-melveny-and-myers-2028-2l-summer-associate-newport-beach-38b63ed?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing)<br>[2028 2L Summer Associate - San Francisco](https://www.bellavego.com/jobs/o-melveny-and-myers-2028-2l-summer-associate-san-francisco-2c1b0bb?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing)<br>[+2 more](https://www.bellavego.com/firms/o-melveny-and-myers/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing-more) |
+| Feb 1 | Quinn Emanuel | [2028 Silicon Valley Summer Associate](https://www.bellavego.com/jobs/quinn-emanuel-2028-silicon-valley-summer-associate-13fa6fe?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing) |
+| Feb 15 | San Diego City Attorney | [Summer 2027 Criminal Division Legal Intern](https://www.bellavego.com/jobs/san-diego-city-attorney-summer-2027-criminal-division-legal-intern-1c01095?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.closing) |
 
 Dates are the ones employers state in their own postings; most state none. Later dates are marked in the tables below. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.deadlines).
 
