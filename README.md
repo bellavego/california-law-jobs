@@ -2,30 +2,28 @@
 
 Legal roles in Los Angeles, San Francisco, San Diego, Irvine and the rest of California: associates, paralegals, legal assistants and in-house counsel.
 
-**597 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/california?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-search).
+**597 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/california?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (24)](#new-in-the-last-3-days-24)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 24 newest roles here now ([titles](#new-in-the-last-3-days-24)).
 
 **Closing in the next 7 days (5 jobs)**
 
-- **Dec 31** · [Summer 2027 Law School Internship](https://www.bellavego.com/jobs/san-francisco-public-defender-summer-2027-law-school-internship-4d71bdb?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · San Francisco Public Defender · San Francisco, CA
-- **Jan 1** · [Legal Practice Assistant](https://www.bellavego.com/jobs/perkins-coie-legal-practice-assistant-db4754d?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · Perkins Coie · Palo Alto, CA
-- **Jan 4** · [Senior Paralegal](https://www.bellavego.com/jobs/boeing-senior-paralegal-87903a1?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · Boeing · Seal Beach, CA +2
-- **Jan 4** · [1L LCLD Scholar (Summer 2027)](https://www.bellavego.com/jobs/hanson-bridgett-1l-lcld-scholar-summer-2027-49aa8e3?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · Hanson Bridgett · San Francisco, CA
-- **Jan 7** · [Senior Corporate Counsel](https://www.bellavego.com/jobs/salesforce-senior-corporate-counsel-b5b6bda?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · Salesforce · San Francisco, CA +2
+- **Dec 31** · [Summer 2027 Law School Internship](https://www.bellavego.com/jobs/san-francisco-public-defender-summer-2027-law-school-internship-4d71bdb?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · San Francisco Public Defender · San Francisco, CA · unpaid
+- **Jan 1** · [Legal Practice Assistant](https://www.bellavego.com/jobs/perkins-coie-legal-practice-assistant-db4754d?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · Perkins Coie · Palo Alto, CA · $83K-$150K a year
+- **Jan 4** · [Senior Paralegal](https://www.bellavego.com/jobs/boeing-senior-paralegal-87903a1?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · Boeing · Seal Beach, CA +2 · $115K-$155K a year
+- **Jan 4** · [1L LCLD Scholar (Summer 2027)](https://www.bellavego.com/jobs/hanson-bridgett-1l-lcld-scholar-summer-2027-49aa8e3?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · Hanson Bridgett · San Francisco, CA · $185K yearly rate
+- **Jan 7** · [Senior Corporate Counsel](https://www.bellavego.com/jobs/salesforce-senior-corporate-counsel-b5b6bda?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · Salesforce · San Francisco, CA +2 · $238K-$345K a year
 - [More closing dates](#more-closing-dates)
+
+Jump to: [New in the last 3 days (24)](#new-in-the-last-3-days-24)
 
 **Newest free jobs**
 
-- [Legal Support Specialist](https://www.bellavego.com/jobs/greenberg-traurig-legal-support-specialist-8434d32?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · Greenberg Traurig · Sacramento, CA · posted Dec 28
+- [Legal Support Specialist](https://www.bellavego.com/jobs/greenberg-traurig-legal-support-specialist-8434d32?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · Greenberg Traurig · Sacramento, CA · $91K-$101K a year · posted Dec 28
 - [Associate Attorney - Civil Litigation](https://www.bellavego.com/jobs/bremer-whyte-associate-attorney-civil-litigation-a663f26?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · Bremer Whyte · Mission Viejo, Woodland Hills · posted Dec 28
-- [Housing Intake and Assessment - Staff Attorney](https://www.bellavego.com/jobs/community-legal-aid-socal-housing-intake-and-assessment-staff-attorney-25de05f?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · Community Legal Aid SoCal · Santa Ana, CA · posted Dec 28
-- [Paralegal (Remote)](https://www.bellavego.com/jobs/first-american-paralegal-remote-ece0abc?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · First American · Santa Ana, CA · posted Dec 28
-- [Staff or Senior Staff Attorney, Workers' Compensation](https://www.bellavego.com/jobs/the-hartford-staff-or-senior-staff-attorney-workers-compensation-7b5d99a?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · The Hartford · Brea, CA +1 · posted Dec 28
-
-**A free account opens 24 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/california?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-24). Sign in with Google, no card.
+- [Housing Intake and Assessment - Staff Attorney](https://www.bellavego.com/jobs/community-legal-aid-socal-housing-intake-and-assessment-staff-attorney-25de05f?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · Community Legal Aid SoCal · Santa Ana, CA · $80K-$98K a year · posted Dec 28
+- [Paralegal (Remote)](https://www.bellavego.com/jobs/first-american-paralegal-remote-ece0abc?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · First American · Santa Ana, CA · $74K-$99K a year · posted Dec 28
+- [Staff or Senior Staff Attorney, Workers' Compensation](https://www.bellavego.com/jobs/the-hartford-staff-or-senior-staff-attorney-workers-compensation-7b5d99a?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-free) · The Hartford · Brea, CA +1 · $119K-$199K a year · posted Dec 28
 
 **Closest lists:** [Summer 2027 Legal Internships in California](https://github.com/bellavego/summer-2027-legal-internships-california) · [Los Angeles Law Jobs](https://github.com/bellavego/los-angeles-law-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
 
@@ -33,7 +31,7 @@ Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (2
 
 **Employers with the most open roles:** Fragomen (30), DLA Piper (29), Allen Matkins (21), Lewis Brisbois (18), Tyson and Mendes (18), Morgan and Morgan (17). 498 postings state pay and 38 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/california-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/california-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -519,4 +517,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/california-law-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/california-law-jobs/issues/new).
