@@ -26,12 +26,6 @@ Jump to: [New in the last 3 days (23)](#new-in-the-last-3-days-23)
 
 **Closest lists:** [Summer 2027 Legal Internships in California](https://github.com/bellavego/summer-2027-legal-internships-california) · [Los Angeles Law Jobs](https://github.com/bellavego/los-angeles-law-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
 
-**739 open postings from 157 employers on our board** (620 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Fragomen (30), DLA Piper (29), Allen Matkins (21), Lewis Brisbois (18), Tyson and Mendes (18), Morgan and Morgan (17). 498 postings state pay and 37 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/california-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## More closing dates
 
 | Closes | Employer | Roles |
@@ -483,6 +477,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | San Francisco - Mid-Level Employment Litigation Associate | San Francisco, CA | 4+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=067b1ac&utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked-trial) |
 | Senior Conflicts and New Business Intake Specialist | Silicon Valley, CA +6 | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=e58a3df&utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked-trial) |
 | EPL & D&O Liability Claim Counsel | Glendale, CA +9 | 2+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=87d7bce&utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked-trial) |
+
+## This list in numbers
+
+**739 open postings from 157 employers on our board** (620 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Fragomen (30), DLA Piper (29), Allen Matkins (21), Lewis Brisbois (18), Tyson and Mendes (18), Morgan and Morgan (17). 498 postings state pay and 37 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/california-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
