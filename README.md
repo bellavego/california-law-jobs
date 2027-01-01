@@ -4,7 +4,7 @@ Legal roles in Los Angeles, San Francisco, San Diego, Irvine and the rest of Cal
 
 **597 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/california?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 24 newest roles here now ([titles](#new-in-the-last-3-days-24)).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 23 newest roles here now ([titles](#new-in-the-last-3-days-23)).
 
 **Closing in the next 7 days (5 jobs)**
 
@@ -15,7 +15,7 @@ Legal roles in Los Angeles, San Francisco, San Diego, Irvine and the rest of Cal
 - **Jan 7** · [Senior Corporate Counsel](https://www.bellavego.com/jobs/salesforce-senior-corporate-counsel-b5b6bda?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.top-closing) · Salesforce · San Francisco, CA +2 · $238K-$345K a year
 - [More closing dates](#more-closing-dates)
 
-Jump to: [New in the last 3 days (24)](#new-in-the-last-3-days-24)
+Jump to: [New in the last 3 days (23)](#new-in-the-last-3-days-23)
 
 **Newest free jobs**
 
@@ -27,7 +27,7 @@ Jump to: [New in the last 3 days (24)](#new-in-the-last-3-days-24)
 
 **Closest lists:** [Summer 2027 Legal Internships in California](https://github.com/bellavego/summer-2027-legal-internships-california) · [Los Angeles Law Jobs](https://github.com/bellavego/los-angeles-law-jobs) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
 
-**739 open postings from 157 employers on our board** (621 different jobs; some are posted once per office).
+**739 open postings from 157 employers on our board** (620 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Fragomen (30), DLA Piper (29), Allen Matkins (21), Lewis Brisbois (18), Tyson and Mendes (18), Morgan and Morgan (17). 498 postings state pay and 38 state a closing date.
 
@@ -455,7 +455,7 @@ Dates are the ones employers state in their own postings; most state none. Later
 
 …and 209 more on [BellAveGo](https://www.bellavego.com/law/california?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.more).
 
-## New in the last 3 days (24)
+## New in the last 3 days (23)
 
 These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.new-trial) with a Google account, no card.
 
@@ -475,7 +475,6 @@ These are the newest roles on our board. The employer shows here on the date giv
 | San Francisco - Junior Employment Litigation Associate | San Francisco, CA | 1+ yr | [Opens Jan 2](https://www.bellavego.com/law/entry-level/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=53ca375&utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked-trial) |
 | San Francisco - Senior Employment Litigation Associate | San Francisco, CA | 6+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=31c5cba&utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked-trial) |
 | Products Liability Litigation - Associate (Junior to Mid-Level) | Sacramento, CA | 2+ yrs (est.) | [Opens Jan 2](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=d8a10e2&utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked-trial) |
-| Patent Development & Strategy Associate | Palo Alto, CA +3 | 3+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/patent-ip-litigation?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=b6e537e&utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked-trial) |
 | Product Counsel | Long Beach, CA | 3+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3fcd910&utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked-trial) |
 | Paralegal - Real Estate | Los Angeles, CA | 10+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3ad4e13&utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked-trial) |
 | Staff Paralegal Intake & Assessment | Santa Ana, CA | 1+ yr | [Opens Jan 1](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=ab35b7c&utm_source=github&utm_medium=list&utm_campaign=california-law-jobs&utm_content=california-law-jobs.locked-trial) |
